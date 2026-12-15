@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-15",
+    "type": "ui",
+    "title_en": "Travelling with your bike",
+    "title_fr": "Voyager avec son vélo",
+    "body_en": "New page listing which bikes are allowed on trains in France and Germany (cargo bikes, max length, tyre width, bike bags) and on planes (e-bike batteries, cabin, hold), with links to the official rules.",
+    "body_fr": "Nouvelle page qui recense les vélos acceptés dans les trains en France et en Allemagne (cargos, longueur max., largeur de pneu, housses) et en avion (batteries de VAE, cabine, soute), avec les liens vers les règles officielles."
+  },
+  {
     "date": "2026-10-29",
     "type": "bike",
     "title_en": "Hara Cargo",

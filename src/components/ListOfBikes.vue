@@ -28,6 +28,15 @@
             ✦
             {{ $t('changelog.button_label') }}
           </button>
+          <button
+            type="button"
+            data-color="secondary"
+            data-size="big"
+            @click="$emit('showTransportModal')"
+          >
+            🧳
+            {{ $t('transport.button_label') }}
+          </button>
         </div>
       </div>
     </div>

@@ -23,11 +23,12 @@
 </template>
 
 <script>
+import { setLocale } from '@/helpers.js'
+
 export default {
   name: 'locale-changer',
   data() {
     return {
-      locale: this.$i18n.locale,
       langs: [
         { label: 'english', value: 'en' },
         { label: 'français', value: 'fr' }
@@ -35,11 +36,15 @@ export default {
       unit: this.$root.useInches ? 'in' : 'cm'
     }
   },
-  watch: {
-    locale(new_locale) {
-      this.$i18n.locale = new_locale
-      document.documentElement.lang = new_locale
-      localStorage.setItem('i18n.locale', new_locale)
+  computed: {
+    // Reads/writes the global locale so other switchers stay in sync
+    locale: {
+      get() {
+        return this.$i18n.locale
+      },
+      set(new_locale) {
+        setLocale(this.$i18n, new_locale)
+      }
     }
   },
   methods: {

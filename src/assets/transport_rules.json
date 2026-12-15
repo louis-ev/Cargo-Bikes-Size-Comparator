@@ -1,0 +1,261 @@
+[
+  {
+    "id": "fr-sncf-tgv-inoui-intercites",
+    "mode": "train",
+    "country": "FR",
+    "operator": "SNCF Voyageurs",
+    "scope_en": "TGV INOUI & Intercités",
+    "scope_fr": "TGV INOUI et Intercités",
+    "effective_from": "2026-12-13",
+    "checked_on": "2026-12-15",
+    "cargo_allowed": "no",
+    "max_length_cm": 185,
+    "max_tire_width_mm": 60,
+    "bag_max_cm": "130 × 90 × 50",
+    "notes_en": [
+      "Not allowed: cargo bikes, longtails, tandems, tricycles and any vehicle with more than two wheels, recumbents, fatbikes, trailers.",
+      "Length is measured overall, accessories included. The 6 cm limit applies to the tyre, not the handlebar.",
+      "Assembled bike: €10 per trip on TGV INOUI and most Intercités, €5 on Intercités Toulouse–Hendaye, Nantes–Lyon, Nantes–Bordeaux and Nancy–Lyon, free without booking on Clermont–Béziers. The bike space is booked together with your ticket, only on trains that have bike spaces.",
+      "Folded or dismantled bike in a labelled bag (max 130 × 90 × 50 cm): free, no booking, stored in the luggage areas.",
+      "A non-compliant bike is charged as non-compliant luggage (€50 for one item, up to €150)."
+    ],
+    "notes_fr": [
+      "Interdits : vélos cargos, longtails, tandems, tricycles et véhicules à plus de deux roues, vélos couchés, fatbikes, remorques.",
+      "La longueur se mesure hors tout, accessoires compris. La limite de 6 cm concerne le pneu, pas le guidon.",
+      "Vélo monté : 10 € par trajet en TGV INOUI et sur la plupart des Intercités, 5 € sur les Intercités Toulouse–Hendaye, Nantes–Lyon, Nantes–Bordeaux et Nancy–Lyon, gratuit et sans réservation sur Clermont–Béziers. La place vélo se réserve en même temps que le billet, uniquement dans les trains équipés.",
+      "Vélo plié ou démonté dans une housse étiquetée (130 × 90 × 50 cm maximum) : gratuit, sans réservation, rangé dans les espaces à bagages.",
+      "Un vélo non conforme est facturé comme bagage non conforme (50 € pour un bagage, jusqu’à 150 €)."
+    ],
+    "sources": [
+      {
+        "label": "SNCF Connect — Transport de votre vélo",
+        "url": "https://www.sncf-connect.com/aide/transport-de-votre-velo"
+      },
+      {
+        "label": "SNCF Connect — Voyager en train avec son vélo",
+        "url": "https://www.sncf-connect.com/train/velo-a-bord"
+      },
+      {
+        "label": "SNCF Voyageurs — Votre vélo à bord",
+        "url": "https://www.sncf-voyageurs.com/fr/voyagez-avec-nous/train-et-velo/votre-velo-a-bord/"
+      },
+      {
+        "label": "Transition Vélo — Prendre le train avec son vélo va devenir encore plus compliqué",
+        "url": "https://www.transitionvelo.com/velo-et-societe/prendre-le-train-avec-son-velo-va-devenir-encore-plus-complique/",
+        "type": "press"
+      }
+    ]
+  },
+  {
+    "id": "fr-ouigo-grande-vitesse",
+    "mode": "train",
+    "country": "FR",
+    "operator": "OUIGO",
+    "scope_en": "OUIGO high-speed trains",
+    "scope_fr": "OUIGO Grande Vitesse",
+    "checked_on": "2026-12-15",
+    "cargo_allowed": "no",
+    "assembled_allowed": false,
+    "max_length_cm": null,
+    "max_tire_width_mm": null,
+    "bag_max_cm": "130 × 90 × 50",
+    "notes_en": [
+      "Not allowed: recumbents, tricycles, tandems, cargo bikes, fatbikes, longtails or extended bikes, trailers, bikes in a cardboard box.",
+      "Assembled bikes are not allowed. The bike must be folded, or dismantled in a bag (max 130 × 90 × 50 cm, 30 kg), with the €5 bike option per trip."
+    ],
+    "notes_fr": [
+      "Interdits : vélos couchés, tricycles, tandems, vélos cargos, fatbikes, longtails ou vélos rallongés, remorques, vélos dans un carton.",
+      "Vélo monté interdit. Le vélo doit être plié, ou démonté dans une housse (130 × 90 × 50 cm et 30 kg maximum), avec l’option vélo à 5 € par trajet."
+    ],
+    "sources": [
+      {
+        "label": "OUIGO — Voyager avec son vélo",
+        "url": "https://www.ouigo.com/services-train-ouigo/voyager-avec-son-velo"
+      },
+      {
+        "label": "OUIGO — Conditions générales de transport et de vente (v74, §4.2.2.2, PDF)",
+        "url": "https://cdn-fr.ouigo.com/edito-v3/2026-10/06-10-2026_CGTV-V74-OUIGO.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fr-ouigo-train-classique",
+    "mode": "train",
+    "country": "FR",
+    "operator": "OUIGO",
+    "scope_en": "OUIGO Train Classique",
+    "scope_fr": "OUIGO Train Classique",
+    "checked_on": "2026-12-15",
+    "cargo_allowed": "no",
+    "max_length_cm": 172,
+    "max_tire_width_mm": 50,
+    "bag_max_cm": "130 × 90 × 50",
+    "notes_en": [
+      "Not allowed: recumbents, tricycles, tandems, cargo bikes, fatbikes, longtails or extended bikes, trailers, bikes in a cardboard box.",
+      "Assembled bike: standard bikes only, max 172 cm long, 30 kg and 5 cm tyres, with the €10 bike option per trip. Panniers must be removed and count as luggage. Not offered on Paris–Bordeaux.",
+      "Paris–Brussels: assembled bikes up to 185 cm (5 cm tyres, 30 kg), Tuesday to Thursday only.",
+      "Folded bike or dismantled bike in a bag (max 130 × 90 × 50 cm, 30 kg): €5 bike option per trip."
+    ],
+    "notes_fr": [
+      "Interdits : vélos couchés, tricycles, tandems, vélos cargos, fatbikes, longtails ou vélos rallongés, remorques, vélos dans un carton.",
+      "Vélo monté : vélos standards uniquement, 172 cm de long, 30 kg et pneus de 5 cm maximum, avec l’option vélo non démonté à 10 € par trajet. Les sacoches doivent être retirées et comptent comme bagages. Option non proposée sur Paris–Bordeaux.",
+      "Paris–Bruxelles : vélo monté jusqu’à 185 cm (pneus de 5 cm, 30 kg), uniquement du mardi au jeudi.",
+      "Vélo plié ou démonté dans une housse (130 × 90 × 50 cm et 30 kg maximum) : option vélo à 5 € par trajet."
+    ],
+    "sources": [
+      {
+        "label": "OUIGO — Voyager avec son vélo",
+        "url": "https://www.ouigo.com/services-train-ouigo/voyager-avec-son-velo"
+      },
+      {
+        "label": "OUIGO — Conditions générales de transport et de vente (v74, §4.2.2.2, PDF)",
+        "url": "https://cdn-fr.ouigo.com/edito-v3/2026-10/06-10-2026_CGTV-V74-OUIGO.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fr-ter",
+    "mode": "train",
+    "country": "FR",
+    "operator": "TER",
+    "scope_en": "Regional trains",
+    "scope_fr": "Trains régionaux",
+    "checked_on": "2026-12-15",
+    "cargo_allowed": "varies",
+    "max_length_cm": null,
+    "max_tire_width_mm": null,
+    "bag_max_cm": "130 × 90",
+    "notes_en": [
+      "Rules are set by each region: accepted bike types, booking and price differ.",
+      "On some trains, an assembled bike needs a booking: free in most regions, €1 to €3 in some. Most TER bike spaces can’t be booked on SNCF Connect: check your region’s TER website.",
+      "Folded bikes or bikes in a bag (max 130 × 90 cm) are generally accepted without booking."
+    ],
+    "notes_fr": [
+      "Les règles sont fixées par chaque région : types de vélos acceptés, réservation et prix varient.",
+      "Dans certains trains, le vélo monté doit être réservé : gratuitement dans la plupart des régions, de 1 € à 3 € dans certaines. La plupart des places vélo TER ne sont pas réservables sur SNCF Connect : vérifiez sur le site TER de votre région.",
+      "Les vélos pliés ou sous housse (130 × 90 cm maximum) sont généralement acceptés sans réservation."
+    ],
+    "sources": [
+      {
+        "label": "SNCF Connect — Transport de votre vélo",
+        "url": "https://www.sncf-connect.com/aide/transport-de-votre-velo"
+      },
+      {
+        "label": "SNCF Connect — Voyager en train avec son vélo",
+        "url": "https://www.sncf-connect.com/train/velo-a-bord"
+      }
+    ]
+  },
+  {
+    "id": "de-db-fernverkehr",
+    "mode": "train",
+    "country": "DE",
+    "operator": "Deutsche Bahn",
+    "scope_en": "Long-distance: ICE, IC & EC",
+    "scope_fr": "Grandes lignes : ICE, IC et EC",
+    "checked_on": "2026-12-15",
+    "cargo_allowed": "no",
+    "max_length_cm": null,
+    "max_tire_width_mm": 60,
+    "bag_max_cm": null,
+    "notes_en": [
+      "Cargo bikes are excluded: “bicycles or pedelecs with fixed structures for carrying loads and/or children” (DB conditions of carriage, §8.2).",
+      "Only two-wheeled, single-seat bikes and pedelecs (up to 250 W). Tandems, recumbents and large tricycles (over 120 cm) are not allowed.",
+      "The bike must fit in the train’s bike holders, usually made for 40 to 60 mm tyres. No maximum length is published.",
+      "Bike ticket (€7.99 to €14.99 in Germany) and bike space reservation are mandatory. Only ICE trains marked with the bike symbol take bikes.",
+      "Folded bikes travel free as hand luggage."
+    ],
+    "notes_fr": [
+      "Vélos cargos exclus : « vélos ou VAE avec des structures fixes pour transporter des charges et/ou des enfants » (conditions de transport DB, §8.2).",
+      "Seuls les vélos et VAE (250 W max) à deux roues et une place sont acceptés. Tandems, vélos couchés et grands tricycles (plus de 120 cm) sont interdits.",
+      "Le vélo doit entrer dans les supports du train, prévus en général pour des pneus de 40 à 60 mm. Aucune longueur maximale n’est publiée.",
+      "Billet vélo (7,99 € à 14,99 € en Allemagne) et réservation d’une place vélo obligatoires. Seuls les ICE marqués du pictogramme vélo acceptent les vélos.",
+      "Les vélos pliés voyagent gratuitement comme bagage à main."
+    ],
+    "sources": [
+      {
+        "label": "bahn.de — Reisen mit Fahrrad (FAQ)",
+        "url": "https://www.bahn.de/faq/pk/service/individuelle-reise/fahrrad"
+      },
+      {
+        "label": "bahn.de — Beförderungsbedingungen der DB AG (from 13.12.2026, §8)",
+        "url": "https://www.bahn.de/agb"
+      }
+    ]
+  },
+  {
+    "id": "de-nahverkehr",
+    "mode": "train",
+    "country": "DE",
+    "operator": "Deutsche Bahn & regional operators",
+    "scope_en": "Regional trains (RE, RB, S-Bahn)",
+    "scope_fr": "Trains régionaux (RE, RB, S-Bahn)",
+    "checked_on": "2026-12-15",
+    "cargo_allowed": "varies",
+    "max_length_cm": null,
+    "max_tire_width_mm": null,
+    "bag_max_cm": null,
+    "notes_en": [
+      "DB’s conditions of carriage also cover its regional trains and exclude cargo bikes there too. Regional transport associations (Verkehrsverbünde) and other operators can apply their own rules.",
+      "No reservation possible: bikes are accepted within the available space.",
+      "A regional bike ticket is usually needed, e.g. €6 per day in Baden-Württemberg, €7.50 in Lower Saxony, €6.30 for 24 h in North Rhine-Westphalia."
+    ],
+    "notes_fr": [
+      "Les conditions de transport DB couvrent aussi ses trains régionaux et y excluent également les vélos cargos. Les communautés de transport régionales (Verkehrsverbünde) et les autres opérateurs peuvent appliquer leurs propres règles.",
+      "Pas de réservation possible : les vélos sont acceptés dans la limite de la place disponible.",
+      "Un billet vélo régional est généralement nécessaire, par exemple 6 € par jour en Bade-Wurtemberg, 7,50 € en Basse-Saxe, 6,30 € pour 24 h en Rhénanie-du-Nord-Westphalie."
+    ],
+    "sources": [
+      {
+        "label": "bahn.de — Reisen mit Fahrrad (FAQ)",
+        "url": "https://www.bahn.de/faq/pk/service/individuelle-reise/fahrrad"
+      },
+      {
+        "label": "bahn.de — Beförderungsbedingungen der DB AG (from 13.12.2026, §8)",
+        "url": "https://www.bahn.de/agb"
+      }
+    ]
+  },
+  {
+    "id": "intl-plane-general",
+    "mode": "plane",
+    "country": null,
+    "operator_en": "All airlines",
+    "operator_fr": "Toutes compagnies",
+    "scope_en": "International rules and common practice",
+    "scope_fr": "Règles internationales et pratiques courantes",
+    "checked_on": "2026-12-15",
+    "cargo_allowed": "freight",
+    "max_battery_wh": 160,
+    "cabin": "rarely",
+    "hold": "packed",
+    "notes_en": [
+      "Lithium batteries over 160 Wh are not allowed on passenger aircraft, in the cabin or in the hold. Most e-bike batteries are between 250 and 750 Wh: the bike can fly, its battery cannot. Ship it separately as dangerous-goods cargo, or rent or buy one at your destination.",
+      "Batteries between 100 and 160 Wh need the airline’s approval. Spare batteries always travel in the cabin, never in the hold.",
+      "In the hold, a bike travels as sports equipment or special baggage, packed in a bag or a box, usually with pedals removed and handlebar turned. Fees, maximum weight and size depend on the airline: check its sports equipment page before booking.",
+      "In the cabin: a folded Brompton (about 58 × 56 × 27 cm) is larger than most airlines’ cabin baggage limits. It usually travels in the hold, in a bag.",
+      "Cargo bikes and longtails usually exceed the size airlines accept as special baggage: freight is generally the only option."
+    ],
+    "notes_fr": [
+      "Les batteries lithium de plus de 160 Wh sont interdites dans les avions de passagers, en cabine comme en soute. La plupart des batteries de VAE font entre 250 et 750 Wh : le vélo peut voyager, pas sa batterie. Il faut l’expédier à part comme marchandise dangereuse, ou en louer ou en acheter une à l’arrivée.",
+      "Entre 100 et 160 Wh, une batterie nécessite l’accord de la compagnie. Les batteries de rechange voyagent toujours en cabine, jamais en soute.",
+      "En soute, le vélo voyage comme équipement sportif ou bagage spécial, emballé dans une housse ou un carton, en général pédales démontées et guidon tourné. Prix, poids et dimensions maximum dépendent de la compagnie : consultez sa page « équipements sportifs » avant de réserver.",
+      "En cabine : un Brompton plié (environ 58 × 56 × 27 cm) dépasse les dimensions bagage cabine de la plupart des compagnies. Il voyage en général en soute, dans une housse.",
+      "Les vélos cargos et longtails dépassent généralement les dimensions acceptées en bagage spécial : le fret est en pratique la seule option."
+    ],
+    "sources": [
+      {
+        "label": "IATA — Safe Travel with Lithium Batteries",
+        "url": "https://www.iata.org/en/youandiata/travelers/batteries/"
+      },
+      {
+        "label": "IATA — Passengers travelling with lithium batteries (PDF, 2026)",
+        "url": "https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/passengers_travelling_with_lithium_batteries.pdf"
+      },
+      {
+        "label": "FAA PackSafe — Batteries carried by airline passengers",
+        "url": "https://www.faa.gov/hazmat/packsafe/resources/airline-passengers-batteries"
+      }
+    ]
+  }
+]

@@ -7,6 +7,7 @@
         :bikes="bikes"
         @showAddBikeModal="add_bike_modal = true"
         @showChangelogModal="openChangelog"
+        @showTransportModal="openTransport"
       />
       <div v-else class="_enabledBikes" key="enabled_bikes">
         <div class="_leftPane">
@@ -48,6 +49,9 @@
     <transition name="fade" mode="out-in">
       <ChangelogModal v-if="changelog_modal" @close="onChangelogClose" />
     </transition>
+    <transition name="fade" mode="out-in">
+      <TransportRulesModal v-if="transport_modal" @close="onTransportClose" />
+    </transition>
   </div>
 </template>
 <script>
@@ -55,6 +59,7 @@ import SideBar from '@/components/SideBar.vue'
 import CanvasView from '@/components/CanvasView.vue'
 import AddBikeModal from '@/components/AddBikeModal.vue'
 import ChangelogModal from '@/components/ChangelogModal.vue'
+import TransportRulesModal from '@/components/TransportRulesModal.vue'
 import ListOfBikes from '@/components/ListOfBikes.vue'
 import { bikeMatchesId } from '@/helpers.js'
 
@@ -67,6 +72,7 @@ export default {
     CanvasView,
     AddBikeModal,
     ChangelogModal,
+    TransportRulesModal,
     ListOfBikes
   },
   data() {
@@ -75,6 +81,7 @@ export default {
 
       add_bike_modal: false,
       changelog_modal: false,
+      transport_modal: false,
       show_sidebar: true,
 
       default_padding_percent: 5,
@@ -157,10 +164,21 @@ export default {
     },
     syncChangelogFromRoute() {
       this.changelog_modal = this.$route.name === 'changelog'
+      this.transport_modal = this.$route.name === 'transport'
     },
     onChangelogClose() {
       this.changelog_modal = false
       if (this.$route.name === 'changelog') {
+        this.$router.replace({ name: 'home', query: this.$route.query })
+      }
+    },
+    openTransport() {
+      if (this.$route.name === 'transport') return
+      this.$router.push({ name: 'transport', query: this.$route.query })
+    },
+    onTransportClose() {
+      this.transport_modal = false
+      if (this.$route.name === 'transport') {
         this.$router.replace({ name: 'home', query: this.$route.query })
       }
     }

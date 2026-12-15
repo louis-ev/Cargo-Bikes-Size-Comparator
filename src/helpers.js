@@ -165,3 +165,13 @@ export const unicodeFlag = function (country) {
   if (flags[key]) return flags[key]
   alert('Missing unicode flag: ' + country)
 }
+
+export const setLocale = function (i18n, locale) {
+  i18n.locale = locale
+  document.documentElement.lang = locale
+  try {
+    localStorage.setItem('i18n.locale', locale)
+  } catch {
+    // storage unavailable: the choice only lasts for this visit
+  }
+}

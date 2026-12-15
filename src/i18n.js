@@ -137,6 +137,43 @@ const i18n = createI18n({
         compact: 'Compact',
         other: 'Other'
       },
+      transport: {
+        button_label: 'Travelling with your bike',
+        title: 'Travelling with your bike',
+        intro:
+          'Which bikes are allowed on board, by mode of transport, country and operator. Cargo bikes and longtails are rarely accepted on long-distance trains and planes, and length, tyre width or battery limits can also apply to regular bikes.',
+        always_check:
+          'Rules change often: always check the official source and your operator before you travel.',
+        jump_to: 'Go to',
+        mode_train: 'Train',
+        mode_plane: 'Plane',
+        general_rules: 'General rules',
+        cargo_bikes: 'Cargo bikes & longtails',
+        cargo_no: 'Not allowed',
+        cargo_varies: 'Depends on region',
+        cargo_freight: 'Freight only',
+        max_length: 'Max length',
+        max_tire_width: 'Max tyre width',
+        bag: 'Bike bag',
+        not_specified: 'Not specified',
+        assembled_bike: 'Assembled bike',
+        assembled_not_allowed: 'Not allowed',
+        max_battery: 'Max battery',
+        cabin: 'Cabin (folded bike)',
+        cabin_rarely: 'Rarely accepted',
+        hold: 'Hold',
+        hold_packed: 'In a bag or box',
+        sources: 'Sources:',
+        source_press: 'press',
+        effective_from: 'In force since {date}',
+        checked_on: 'Checked on {date}',
+        contribute:
+          'Spotted an error or an outdated rule? Want to add a country, an operator or an airline? Send me the official link.',
+        contribute_button: 'Report an error or suggest an addition',
+        mail_subject: 'bike comparator / travelling with your bike',
+        mail_body:
+          'Train, plane or other:\nCountry:\nOperator or airline:\nWhat is wrong or missing:\nLink to the official source:\n'
+      },
       changelog: {
         title: "What's new",
         empty: 'No updates in the last two years.',
@@ -358,6 +395,43 @@ const i18n = createI18n({
         longdiamond: 'Longdiamond',
         compact: 'Compact',
         other: 'Autre'
+      },
+      transport: {
+        button_label: 'Voyager avec son vélo',
+        title: 'Voyager avec son vélo',
+        intro:
+          'Quels vélos sont acceptés à bord, par mode de transport, pays et transporteur. Les vélos cargos et longtails sont rarement admis dans les trains grandes lignes et en avion, et des limites de longueur, de largeur de pneu ou de batterie peuvent aussi concerner des vélos classiques.',
+        always_check:
+          'Les règles changent souvent : vérifiez toujours la source officielle et votre transporteur avant de partir.',
+        jump_to: 'Aller à',
+        mode_train: 'Train',
+        mode_plane: 'Avion',
+        general_rules: 'Règles générales',
+        cargo_bikes: 'Cargos et longtails',
+        cargo_no: 'Interdits',
+        cargo_varies: 'Selon la région',
+        cargo_freight: 'Fret uniquement',
+        max_length: 'Longueur max.',
+        max_tire_width: 'Largeur de pneu max.',
+        bag: 'Housse',
+        not_specified: 'Non précisée',
+        assembled_bike: 'Vélo monté',
+        assembled_not_allowed: 'Interdit',
+        max_battery: 'Batterie max.',
+        cabin: 'Cabine (vélo plié)',
+        cabin_rarely: 'Rarement accepté',
+        hold: 'Soute',
+        hold_packed: 'En housse ou carton',
+        sources: 'Sources :',
+        source_press: 'presse',
+        effective_from: 'En vigueur depuis le {date}',
+        checked_on: 'Vérifié le {date}',
+        contribute:
+          'Vous avez repéré une erreur ou une règle périmée ? Vous voulez ajouter un pays, un transporteur ou une compagnie aérienne ? Envoyez-moi le lien officiel.',
+        contribute_button: 'Signaler une erreur ou proposer un ajout',
+        mail_subject: 'comparateur de vélos / voyager avec son vélo',
+        mail_body:
+          'Train, avion ou autre :\nPays :\nTransporteur ou compagnie :\nCe qui est faux ou manquant :\nLien vers la source officielle :\n'
       },
       changelog: {
         title: 'Nouveautés',

@@ -14,6 +14,11 @@ const router = createRouter({
       name: 'changelog',
       component: HomeView,
       meta: { open_changelog: true }
+    },
+    {
+      path: '/transport',
+      name: 'transport',
+      component: HomeView
     }
     // {
     //   path: '/about',
