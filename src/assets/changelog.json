@@ -1,6 +1,14 @@
 [
   {
     "date": "2026-12-15",
+    "type": "bike",
+    "title_en": "Xtracycle Junction",
+    "title_fr": "Xtracycle Junction",
+    "body_en": "New longtail added to the database.",
+    "body_fr": "Nouveau longtail ajouté à la base de données."
+  },
+  {
+    "date": "2026-12-15",
     "type": "ui",
     "title_en": "Travelling with your bike",
     "title_fr": "Voyager avec son vélo",
