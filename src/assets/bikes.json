@@ -4406,7 +4406,7 @@
     "model": "Junction",
     "bike_type": "longtail",
     "src": "xtracycle-junction.png",
-    "bike_length_cm": 195,
+    "bike_length_cm": 190,
     "weight": 30,
     "bike_length_percent": 0.768,
     "left_margin_percent": 0.15,
