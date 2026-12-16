@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-16",
+    "type": "bike",
+    "title_en": "Yuba Kombi Nexus",
+    "title_fr": "Yuba Kombi Nexus",
+    "body_en": "New longtail added to the database.",
+    "body_fr": "Nouveau longtail ajouté à la base de données."
+  },
+  {
     "date": "2026-12-15",
     "type": "bike",
     "title_en": "Xtracycle Junction",
